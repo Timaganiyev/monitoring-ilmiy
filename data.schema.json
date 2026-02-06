@@ -1,0 +1,1397 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Generated Schema",
+  "type": "object",
+  "properties": {
+    "CONSTANTS": {
+      "type": "object",
+      "properties": {
+        "ACHIEVEMENTS": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "count": {
+                "type": "integer",
+                "examples": [
+                  1,
+                  2,
+                  3
+                ]
+              },
+              "id": {
+                "type": "integer",
+                "examples": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ]
+              },
+              "professorId": {
+                "type": "integer",
+                "examples": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10
+                ]
+              },
+              "quarter": {
+                "type": "integer",
+                "examples": [
+                  1,
+                  2
+                ]
+              },
+              "subType": {
+                "type": "string",
+                "examples": [
+                  "O\u2018quv qo\u2018llanma",
+                  "Respublika tanlovi 1-o\u2018rin",
+                  "Bajarilayotgan xalqaro loyiha",
+                  "PhD rahbarlik",
+                  "DSc rahbarlik",
+                  "DGU",
+                  "publication",
+                  "Xorijiy stajirovka",
+                  "OAK respublika",
+                  "Scopus Q3",
+                  "Monografiya",
+                  "Scopus Q1"
+                ]
+              },
+              "type": {
+                "type": "string",
+                "examples": [
+                  "methodological_work",
+                  "publication",
+                  "Xalqaro konferensiya",
+                  "supervision",
+                  "international_activity",
+                  "intellectual_property",
+                  "student_achievement",
+                  "project"
+                ]
+              },
+              "year": {
+                "type": "integer",
+                "examples": [
+                  2026
+                ]
+              }
+            },
+            "additionalProperties": true
+          }
+        },
+        "DEPARTMENTS": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "facultyId": {
+                "type": "integer",
+                "examples": [
+                  1,
+                  2,
+                  3
+                ]
+              },
+              "id": {
+                "type": "integer",
+                "examples": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13
+                ]
+              },
+              "name": {
+                "type": "string",
+                "examples": [
+                  "Tarix",
+                  "Matematika va ta\u2019limda axborot texnologiyalari",
+                  "Xorijiy til nazariyasi va amaliyoti",
+                  "Tabiiy fanlar",
+                  "Pedagogika",
+                  "Geografiya",
+                  "Jismoniy madaniyat",
+                  "Til va adabiyot",
+                  "Maktabgacha ta\u2019lim",
+                  "Boshlang\u2018ich ta\u2019lim nazariyasi",
+                  "Ijtimoiy fanlar",
+                  "San\u2019atshunoslik",
+                  "Boshlang\u2018ich ta\u2019lim metodikasi"
+                ]
+              }
+            },
+            "additionalProperties": true
+          }
+        },
+        "EMPLOYMENT_TYPES": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "FACULTIES": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "integer",
+                "examples": [
+                  1,
+                  2,
+                  3
+                ]
+              },
+              "name": {
+                "type": "string",
+                "examples": [
+                  "Filologiya",
+                  "Ijtimoiy fanlar",
+                  "Pedagogika"
+                ]
+              }
+            },
+            "additionalProperties": true
+          }
+        },
+        "PLANS": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "planItems": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "count": {
+                      "type": "integer",
+                      "examples": [
+                        1
+                      ]
+                    },
+                    "subType": {
+                      "type": "string",
+                      "examples": [
+                        "DSc rahbarlik",
+                        "Darslik",
+                        "Scopus Q1"
+                      ]
+                    },
+                    "type": {
+                      "type": "string",
+                      "examples": [
+                        "methodological_work",
+                        "supervision",
+                        "publication"
+                      ]
+                    }
+                  },
+                  "additionalProperties": true
+                }
+              },
+              "professorId": {
+                "type": "integer",
+                "examples": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15,
+                  16,
+                  17,
+                  18,
+                  19,
+                  20
+                ]
+              },
+              "year": {
+                "type": "integer",
+                "examples": [
+                  2026
+                ]
+              },
+              "id": {
+                "type": "integer",
+                "examples": [
+                  18,
+                  19,
+                  20
+                ]
+              }
+            },
+            "additionalProperties": true
+          }
+        },
+        "POSITIONS": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "PROFESSORS": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "birthDate": {
+                "type": "string",
+                "examples": [
+                  "1976-12-25",
+                  "1990-02-28",
+                  "1991-11-30",
+                  "1988-09-05",
+                  "1985-05-14",
+                  "1972-01-25",
+                  "1980-11-20",
+                  "1998-07-17",
+                  "1977-04-22",
+                  "1975-03-15",
+                  "1981-06-30",
+                  "1995-04-12",
+                  "1986-02-11",
+                  "1968-08-19",
+                  "1970-09-23",
+                  "1992-10-10",
+                  "1979-12-01",
+                  "1982-07-01",
+                  "1983-01-08",
+                  "1984-06-15"
+                ],
+                "format": "date"
+              },
+              "degree": {
+                "type": "string",
+                "examples": [
+                  "Yo\u2018q",
+                  "PhD",
+                  "DSc"
+                ]
+              },
+              "departmentId": {
+                "type": "integer",
+                "examples": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13
+                ]
+              },
+              "employmentType": {
+                "type": "string",
+                "examples": [
+                  "Ichki o\u2018rindosh",
+                  "Asosiy",
+                  "Tashqi o\u2018rindosh"
+                ]
+              },
+              "firstName": {
+                "type": "string",
+                "examples": [
+                  "Sevara",
+                  "Dilnoza",
+                  "Sanjar",
+                  "Javohir",
+                  "Shahnoza",
+                  "Nodira",
+                  "Laylo",
+                  "Ali",
+                  "Vali",
+                  "Zarina",
+                  "Timur",
+                  "Sardor",
+                  "Aziz",
+                  "Kamola",
+                  "Oybek",
+                  "Madina",
+                  "Ulugbek",
+                  "Gulnora"
+                ]
+              },
+              "gender": {
+                "type": "string",
+                "examples": [
+                  "erkak",
+                  "ayol"
+                ]
+              },
+              "id": {
+                "type": "integer",
+                "examples": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15,
+                  16,
+                  17,
+                  18,
+                  19,
+                  20
+                ]
+              },
+              "lastName": {
+                "type": "string",
+                "examples": [
+                  "Saidov",
+                  "Azizova",
+                  "Ganiyeva",
+                  "Sobirov",
+                  "Rahmatov",
+                  "Qodirova",
+                  "Valiyeva",
+                  "Hakimov",
+                  "Qosimov",
+                  "Zokirov",
+                  "Ibragimova",
+                  "Kamalova",
+                  "Mannopov",
+                  "Abdullayeva",
+                  "Usmonova",
+                  "Teshayev",
+                  "Sultanov",
+                  "Yuldashev",
+                  "Karimov",
+                  "Nazarova"
+                ]
+              },
+              "patronymic": {
+                "type": "string",
+                "examples": [
+                  "Rustamovna",
+                  "Ulugbekovich",
+                  "Botirivich",
+                  "Nematovich",
+                  "Karimovna",
+                  "Bahodirovich",
+                  "Azizovna",
+                  "Nazarovna",
+                  "Zokirovna",
+                  "Alisherovna",
+                  "Valiyevich",
+                  "Anvarovna",
+                  "Erkinovich",
+                  "Qosimovich",
+                  "Sardorovich",
+                  "Oybekovna",
+                  "Olimovich",
+                  "Timurovna",
+                  "Sobirovich"
+                ]
+              },
+              "phone": {
+                "type": "string",
+                "examples": [
+                  "+998901234567",
+                  "+998903456789",
+                  "+998913456789",
+                  "+998904567890",
+                  "+998916789012",
+                  "+998902345678",
+                  "+998915678901",
+                  "+998931234567",
+                  "+998933456789",
+                  "+998911234567",
+                  "+998934567890",
+                  "+998935678901",
+                  "+998932345678",
+                  "+998906789012",
+                  "+998908901234",
+                  "+998905678901",
+                  "+998912345678",
+                  "+998909012345",
+                  "+998914567890",
+                  "+998907890123"
+                ],
+                "format": "phone"
+              },
+              "position": {
+                "type": "string",
+                "examples": [
+                  "Kafedra mudiri",
+                  "Dotsent",
+                  "O\u2018qituvchi",
+                  "Katta o\u2018qituvchi",
+                  "Professor",
+                  "Assistent"
+                ]
+              },
+              "staffUnit": {
+                "anyOf": [
+                  {
+                    "anyOf": [
+                      {
+                        "anyOf": [
+                          {
+                            "anyOf": [
+                              {
+                                "anyOf": [
+                                  {
+                                    "anyOf": [
+                                      {
+                                        "anyOf": [
+                                          {
+                                            "anyOf": [
+                                              {
+                                                "anyOf": [
+                                                  {
+                                                    "anyOf": [
+                                                      {
+                                                        "anyOf": [
+                                                          {
+                                                            "anyOf": [
+                                                              {
+                                                                "anyOf": [
+                                                                  {
+                                                                    "anyOf": [
+                                                                      {
+                                                                        "anyOf": [
+                                                                          {
+                                                                            "anyOf": [
+                                                                              {
+                                                                                "anyOf": [
+                                                                                  {
+                                                                                    "anyOf": [
+                                                                                      {
+                                                                                        "type": "integer",
+                                                                                        "examples": [
+                                                                                          1
+                                                                                        ]
+                                                                                      },
+                                                                                      {
+                                                                                        "type": "number",
+                                                                                        "examples": [
+                                                                                          0.75
+                                                                                        ]
+                                                                                      }
+                                                                                    ]
+                                                                                  },
+                                                                                  {
+                                                                                    "type": "integer",
+                                                                                    "examples": [
+                                                                                      1
+                                                                                    ]
+                                                                                  }
+                                                                                ]
+                                                                              },
+                                                                              {
+                                                                                "type": "integer",
+                                                                                "examples": [
+                                                                                  1
+                                                                                ]
+                                                                              }
+                                                                            ]
+                                                                          },
+                                                                          {
+                                                                            "type": "number",
+                                                                            "examples": [
+                                                                              0.5
+                                                                            ]
+                                                                          }
+                                                                        ]
+                                                                      },
+                                                                      {
+                                                                        "type": "integer",
+                                                                        "examples": [
+                                                                          1
+                                                                        ]
+                                                                      }
+                                                                    ]
+                                                                  },
+                                                                  {
+                                                                    "type": "integer",
+                                                                    "examples": [
+                                                                      1
+                                                                    ]
+                                                                  }
+                                                                ]
+                                                              },
+                                                              {
+                                                                "type": "integer",
+                                                                "examples": [
+                                                                  1
+                                                                ]
+                                                              }
+                                                            ]
+                                                          },
+                                                          {
+                                                            "type": "integer",
+                                                            "examples": [
+                                                              1
+                                                            ]
+                                                          }
+                                                        ]
+                                                      },
+                                                      {
+                                                        "type": "integer",
+                                                        "examples": [
+                                                          1
+                                                        ]
+                                                      }
+                                                    ]
+                                                  },
+                                                  {
+                                                    "type": "integer",
+                                                    "examples": [
+                                                      1
+                                                    ]
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "type": "number",
+                                                "examples": [
+                                                  0.75
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "type": "integer",
+                                            "examples": [
+                                              1
+                                            ]
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "type": "integer",
+                                        "examples": [
+                                          1
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "type": "integer",
+                                    "examples": [
+                                      1
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "type": "integer",
+                                "examples": [
+                                  1
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "type": "integer",
+                            "examples": [
+                              1
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "type": "integer",
+                        "examples": [
+                          1
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "integer",
+                    "examples": [
+                      1
+                    ]
+                  }
+                ]
+              },
+              "title": {
+                "type": "string",
+                "examples": [
+                  "Yo\u2018q",
+                  "Dotsent",
+                  "Professor"
+                ]
+              }
+            },
+            "additionalProperties": true
+          }
+        },
+        "PROJECTS": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "departmentId": {
+                "type": "integer",
+                "examples": [
+                  1,
+                  5,
+                  6,
+                  7
+                ]
+              },
+              "direction": {
+                "type": "string",
+                "examples": [
+                  "Innovatsion",
+                  "Amaliy",
+                  "Fundamental"
+                ]
+              },
+              "duration": {
+                "type": "integer",
+                "examples": [
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              },
+              "facultyId": {
+                "type": "integer",
+                "examples": [
+                  1,
+                  2
+                ]
+              },
+              "id": {
+                "type": "integer",
+                "examples": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6
+                ]
+              },
+              "leaderName": {
+                "type": "string",
+                "examples": [
+                  "Karimov Ali Valiyevich",
+                  "Qosimov Javohir Erkinovich",
+                  "Sodiqov Anvar",
+                  "Usmonova Sevara Karimovna",
+                  "Nazarova Laylo Anvarovna",
+                  "Abdullayeva Madina Zokirovna"
+                ]
+              },
+              "leaderPosition": {
+                "type": "string",
+                "examples": [
+                  "Talaba",
+                  "Professor-o\u2018qituvchi"
+                ]
+              },
+              "name": {
+                "type": "string",
+                "examples": [
+                  "Maktabgacha ta'limda raqamli pedagogika",
+                  "O'zbek adabiyotining yangi qirralari",
+                  "Kvant hisoblashlar uchun yangi algoritmlar",
+                  "Erasmus+ xalqaro grant",
+                  "Pedagogika Tech Spinoff",
+                  "EduAI - Sun'iy intellektli repetitor"
+                ]
+              },
+              "totalFunding": {
+                "type": "integer",
+                "examples": [
+                  1200,
+                  80,
+                  50,
+                  500,
+                  150,
+                  250
+                ]
+              },
+              "type": {
+                "type": "string",
+                "examples": [
+                  "Startap",
+                  "Grant",
+                  "Spinoff",
+                  "Loyiha"
+                ]
+              }
+            },
+            "additionalProperties": true
+          }
+        },
+        "PROJECT_DIRECTIONS": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "PROJECT_DURATIONS": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          }
+        },
+        "PROJECT_LEADER_POSITIONS": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "PROJECT_TYPES": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "SCORING_SYSTEM": {
+          "type": "object",
+          "properties": {
+            "intellectual_property": {
+              "type": "object",
+              "properties": {
+                "DGU": {
+                  "type": "object",
+                  "properties": {
+                    "description": {
+                      "type": "string",
+                      "examples": [
+                        "Dasturiy mahsulot uchun guvohnoma"
+                      ]
+                    },
+                    "score": {
+                      "type": "integer",
+                      "examples": [
+                        2
+                      ]
+                    }
+                  },
+                  "additionalProperties": true
+                },
+                "Patent": {
+                  "type": "object",
+                  "properties": {
+                    "description": {
+                      "type": "string",
+                      "examples": [
+                        "Ixtiro uchun olingan patent"
+                      ]
+                    },
+                    "score": {
+                      "type": "integer",
+                      "examples": [
+                        10
+                      ]
+                    }
+                  },
+                  "additionalProperties": true
+                }
+              },
+              "additionalProperties": true
+            },
+            "international_activity": {
+              "type": "object",
+              "properties": {
+                "Xorijiy professor jalb qilish": {
+                  "type": "object",
+                  "properties": {
+                    "description": {
+                      "type": "string",
+                      "examples": [
+                        "O'quv jarayoniga xorijiy professor yoki mutaxassisni jalb qilish"
+                      ]
+                    },
+                    "score": {
+                      "type": "integer",
+                      "examples": [
+                        5
+                      ]
+                    }
+                  },
+                  "additionalProperties": true
+                },
+                "Xorijiy stajirovka": {
+                  "type": "object",
+                  "properties": {
+                    "description": {
+                      "type": "string",
+                      "examples": [
+                        "Xorijiy mamlakatlarda o'tilgan malaka oshirish yoki stajirovka"
+                      ]
+                    },
+                    "score": {
+                      "type": "integer",
+                      "examples": [
+                        10
+                      ]
+                    }
+                  },
+                  "additionalProperties": true
+                }
+              },
+              "additionalProperties": true
+            },
+            "methodological_work": {
+              "type": "object",
+              "properties": {
+                "Darslik": {
+                  "type": "object",
+                  "properties": {
+                    "description": {
+                      "type": "string",
+                      "examples": [
+                        "Nashr etilgan darslik"
+                      ]
+                    },
+                    "score": {
+                      "type": "integer",
+                      "examples": [
+                        8
+                      ]
+                    }
+                  },
+                  "additionalProperties": true
+                },
+                "Monografiya": {
+                  "type": "object",
+                  "properties": {
+                    "description": {
+                      "type": "string",
+                      "examples": [
+                        "Nashr etilgan monografiya"
+                      ]
+                    },
+                    "score": {
+                      "type": "integer",
+                      "examples": [
+                        6
+                      ]
+                    }
+                  },
+                  "additionalProperties": true
+                },
+                "O\u2018quv qo\u2018llanma": {
+                  "type": "object",
+                  "properties": {
+                    "description": {
+                      "type": "string",
+                      "examples": [
+                        "Nashr etilgan o'quv qo'llanma"
+                      ]
+                    },
+                    "score": {
+                      "type": "integer",
+                      "examples": [
+                        4
+                      ]
+                    }
+                  },
+                  "additionalProperties": true
+                }
+              },
+              "additionalProperties": true
+            },
+            "project": {
+              "type": "object",
+              "properties": {
+                "Bajarilayotgan davlat loyihasi": {
+                  "type": "object",
+                  "properties": {
+                    "description": {
+                      "type": "string",
+                      "examples": [
+                        "Rahbarlik qilinayotgan davlat ilmiy loyihasi"
+                      ]
+                    },
+                    "score": {
+                      "type": "integer",
+                      "examples": [
+                        15
+                      ]
+                    }
+                  },
+                  "additionalProperties": true
+                },
+                "Bajarilayotgan xalqaro loyiha": {
+                  "type": "object",
+                  "properties": {
+                    "description": {
+                      "type": "string",
+                      "examples": [
+                        "Rahbarlik qilinayotgan xalqaro ilmiy loyiha"
+                      ]
+                    },
+                    "score": {
+                      "type": "integer",
+                      "examples": [
+                        20
+                      ]
+                    }
+                  },
+                  "additionalProperties": true
+                },
+                "Davlat granti arizasi": {
+                  "type": "object",
+                  "properties": {
+                    "description": {
+                      "type": "string",
+                      "examples": [
+                        "Topshirilgan davlat granti arizasi"
+                      ]
+                    },
+                    "score": {
+                      "type": "integer",
+                      "examples": [
+                        5
+                      ]
+                    }
+                  },
+                  "additionalProperties": true
+                },
+                "Xalqaro grant arizasi": {
+                  "type": "object",
+                  "properties": {
+                    "description": {
+                      "type": "string",
+                      "examples": [
+                        "Topshirilgan xalqaro grant arizasi"
+                      ]
+                    },
+                    "score": {
+                      "type": "integer",
+                      "examples": [
+                        5
+                      ]
+                    }
+                  },
+                  "additionalProperties": true
+                }
+              },
+              "additionalProperties": true
+            },
+            "publication": {
+              "type": "object",
+              "properties": {
+                "OAK respublika": {
+                  "type": "object",
+                  "properties": {
+                    "description": {
+                      "type": "string",
+                      "examples": [
+                        "OAK ro'yxatidagi respublika jurnallaridagi maqola"
+                      ]
+                    },
+                    "score": {
+                      "type": "integer",
+                      "examples": [
+                        3
+                      ]
+                    }
+                  },
+                  "additionalProperties": true
+                },
+                "OAK xalqaro": {
+                  "type": "object",
+                  "properties": {
+                    "description": {
+                      "type": "string",
+                      "examples": [
+                        "OAK ro'yxatidagi xalqaro jurnallardagi maqola"
+                      ]
+                    },
+                    "score": {
+                      "type": "integer",
+                      "examples": [
+                        3
+                      ]
+                    }
+                  },
+                  "additionalProperties": true
+                },
+                "Scopus Q1": {
+                  "type": "object",
+                  "properties": {
+                    "description": {
+                      "type": "string",
+                      "examples": [
+                        "Scopus bazasidagi Q1 jurnallaridagi maqola"
+                      ]
+                    },
+                    "score": {
+                      "type": "integer",
+                      "examples": [
+                        15
+                      ]
+                    }
+                  },
+                  "additionalProperties": true
+                },
+                "Scopus Q2": {
+                  "type": "object",
+                  "properties": {
+                    "description": {
+                      "type": "string",
+                      "examples": [
+                        "Scopus bazasidagi Q2 jurnallaridagi maqola"
+                      ]
+                    },
+                    "score": {
+                      "type": "integer",
+                      "examples": [
+                        12
+                      ]
+                    }
+                  },
+                  "additionalProperties": true
+                },
+                "Scopus Q3": {
+                  "type": "object",
+                  "properties": {
+                    "description": {
+                      "type": "string",
+                      "examples": [
+                        "Scopus bazasidagi Q3 jurnallaridagi maqola"
+                      ]
+                    },
+                    "score": {
+                      "type": "integer",
+                      "examples": [
+                        10
+                      ]
+                    }
+                  },
+                  "additionalProperties": true
+                },
+                "Scopus Q4": {
+                  "type": "object",
+                  "properties": {
+                    "description": {
+                      "type": "string",
+                      "examples": [
+                        "Scopus bazasidagi Q4 jurnallaridagi maqola"
+                      ]
+                    },
+                    "score": {
+                      "type": "integer",
+                      "examples": [
+                        8
+                      ]
+                    }
+                  },
+                  "additionalProperties": true
+                },
+                "Xalqaro konferensiya": {
+                  "type": "object",
+                  "properties": {
+                    "description": {
+                      "type": "string",
+                      "examples": [
+                        "Xalqaro miqyosdagi konferensiya materiallaridagi maqola"
+                      ]
+                    },
+                    "score": {
+                      "type": "integer",
+                      "examples": [
+                        6
+                      ]
+                    }
+                  },
+                  "additionalProperties": true
+                }
+              },
+              "additionalProperties": true
+            },
+            "student_achievement": {
+              "type": "object",
+              "properties": {
+                "Respublika tanlovi 1-o\u2018rin": {
+                  "type": "object",
+                  "properties": {
+                    "description": {
+                      "type": "string",
+                      "examples": [
+                        "Talabaning respublika tanlovidagi 1-o'rin g'olibligi"
+                      ]
+                    },
+                    "score": {
+                      "type": "integer",
+                      "examples": [
+                        3
+                      ]
+                    }
+                  },
+                  "additionalProperties": true
+                },
+                "Respublika tanlovi 2-o\u2018rin": {
+                  "type": "object",
+                  "properties": {
+                    "description": {
+                      "type": "string",
+                      "examples": [
+                        "Talabaning respublika tanlovidagi 2-o'rin g'olibligi"
+                      ]
+                    },
+                    "score": {
+                      "type": "integer",
+                      "examples": [
+                        2
+                      ]
+                    }
+                  },
+                  "additionalProperties": true
+                },
+                "Respublika tanlovi 3-o\u2018rin": {
+                  "type": "object",
+                  "properties": {
+                    "description": {
+                      "type": "string",
+                      "examples": [
+                        "Talabaning respublika tanlovidagi 3-o'rin g'olibligi"
+                      ]
+                    },
+                    "score": {
+                      "type": "integer",
+                      "examples": [
+                        1
+                      ]
+                    }
+                  },
+                  "additionalProperties": true
+                },
+                "Xalqaro tanlov 1-o\u2018rin": {
+                  "type": "object",
+                  "properties": {
+                    "description": {
+                      "type": "string",
+                      "examples": [
+                        "Talabaning xalqaro tanlovdagi 1-o'rin g'olibligi"
+                      ]
+                    },
+                    "score": {
+                      "type": "integer",
+                      "examples": [
+                        6
+                      ]
+                    }
+                  },
+                  "additionalProperties": true
+                },
+                "Xalqaro tanlov 2-o\u2018rin": {
+                  "type": "object",
+                  "properties": {
+                    "description": {
+                      "type": "string",
+                      "examples": [
+                        "Talabaning xalqaro tanlovdagi 2-o'rin g'olibligi"
+                      ]
+                    },
+                    "score": {
+                      "type": "integer",
+                      "examples": [
+                        5
+                      ]
+                    }
+                  },
+                  "additionalProperties": true
+                },
+                "Xalqaro tanlov 3-o\u2018rin": {
+                  "type": "object",
+                  "properties": {
+                    "description": {
+                      "type": "string",
+                      "examples": [
+                        "Talabaning xalqaro tanlovdagi 3-o'rin g'olibligi"
+                      ]
+                    },
+                    "score": {
+                      "type": "integer",
+                      "examples": [
+                        4
+                      ]
+                    }
+                  },
+                  "additionalProperties": true
+                }
+              },
+              "additionalProperties": true
+            },
+            "supervision": {
+              "type": "object",
+              "properties": {
+                "DSc rahbarlik": {
+                  "type": "object",
+                  "properties": {
+                    "description": {
+                      "type": "string",
+                      "examples": [
+                        "DSc dissertatsiyasiga ilmiy rahbarlik"
+                      ]
+                    },
+                    "score": {
+                      "type": "integer",
+                      "examples": [
+                        15
+                      ]
+                    }
+                  },
+                  "additionalProperties": true
+                },
+                "Kengash a\u2019zoligi": {
+                  "type": "object",
+                  "properties": {
+                    "description": {
+                      "type": "string",
+                      "examples": [
+                        "Ilmiy kengash a'zoligi"
+                      ]
+                    },
+                    "score": {
+                      "type": "integer",
+                      "examples": [
+                        10
+                      ]
+                    }
+                  },
+                  "additionalProperties": true
+                },
+                "PhD rahbarlik": {
+                  "type": "object",
+                  "properties": {
+                    "description": {
+                      "type": "string",
+                      "examples": [
+                        "PhD dissertatsiyasiga ilmiy rahbarlik"
+                      ]
+                    },
+                    "score": {
+                      "type": "integer",
+                      "examples": [
+                        10
+                      ]
+                    }
+                  },
+                  "additionalProperties": true
+                },
+                "Seminar a\u2019zoligi": {
+                  "type": "object",
+                  "properties": {
+                    "description": {
+                      "type": "string",
+                      "examples": [
+                        "Ilmiy seminar a'zoligi"
+                      ]
+                    },
+                    "score": {
+                      "type": "integer",
+                      "examples": [
+                        5
+                      ]
+                    }
+                  },
+                  "additionalProperties": true
+                }
+              },
+              "additionalProperties": true
+            }
+          },
+          "additionalProperties": true
+        },
+        "USERS": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "integer",
+                "examples": [
+                  1,
+                  3
+                ]
+              },
+              "password": {
+                "type": "string",
+                "examples": [
+                  "",
+                  "ilmiy_renessans_2026"
+                ]
+              },
+              "role": {
+                "type": "string",
+                "examples": [
+                  "superadmin",
+                  "guest"
+                ]
+              },
+              "username": {
+                "type": "string",
+                "examples": [
+                  "ganiyevtimur",
+                  "guest"
+                ]
+              }
+            },
+            "additionalProperties": true
+          }
+        }
+      },
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": true
+}
